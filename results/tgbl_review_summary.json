@@ -1,0 +1,87 @@
+{
+  "dataset": "tgbl-review",
+  "task": "dynamic_link_prediction",
+  "eval_metric": "mrr",
+  "streaming_protocol": "[per-timestamp] strictly ts_hist < t; true edges at t committed strictly AFTER scoring all queries at t; negative samples never enter memory",
+  "scorer_architecture": "Native C++20+OpenMP 48-Feature Streaming Hawkes/2-Hop/CF Engine + 36-Feature Non-Negative Monotone Regime-Gated Convex Listwise-InfoNCE/BPR Scorer",
+  "n_nodes": 352637,
+  "n_edges_total": 4873540,
+  "n_edges_train": 3413837,
+  "n_edges_val": 730784,
+  "n_edges_test": 728919,
+  "n_train_queries_sampled": 53617,
+  "k_train_negatives": 24,
+  "train_repeat_rate": 0.0029,
+  "taus5_train_only": [
+    16067.808,
+    160678.08,
+    1606780.8,
+    16067808.0,
+    160678080.0
+  ],
+  "enable_cooc": true,
+  "op16_future_corruption_proof": {
+    "past_max_abs_diff": 0.0,
+    "post_cut_max_abs_diff": 18.63324546813965,
+    "n_past_cands": 4746
+  },
+  "val_selected_model": "Mono_InfoNCE_G0",
+  "val_all_candidates": {
+    "EdgeBank_Streaming": 0.142252,
+    "NoMS_g0": 0.20349,
+    "NoMS_g1": 0.157732,
+    "NoMS_g2": 0.157708,
+    "No2H_g0": 0.200899,
+    "No2H_g1": 0.153228,
+    "No2H_g2": 0.153228,
+    "Mono_InfoNCE_G0": 0.26833,
+    "Mono_InfoNCE_G3": 0.191061,
+    "Mono_InfoNCE_G15": 0.153435,
+    "Mono_InfoNCE_G100": 0.153417,
+    "Mono_Info1e4_G15": 0.153351,
+    "Mono_BPR_G0": 0.23952,
+    "Mono_BPR_G15": 0.15718,
+    "Mono_Blend_G0": 0.258247,
+    "Mono_Blend_G15": 0.154913,
+    "Mono_Blend_G100": 0.154906
+  },
+  "official_val_mrr": {
+    "EdgeBank_Streaming": 0.142252,
+    "Ablation_NoMultiScale": 0.20349,
+    "Ablation_No2Hop": 0.200899,
+    "BW_TGB_PRISM_Full": 0.26833
+  },
+  "official_test_mrr": {
+    "EdgeBank_Streaming": 0.167233,
+    "Ablation_NoMultiScale": 0.270504,
+    "Ablation_No2Hop": 0.288709,
+    "BW_TGB_PRISM_Full": 0.348525
+  },
+  "paired_wilcoxon_test_mrr": {
+    "Full_vs_EdgeBank": {
+      "delta": 0.18129196793301933,
+      "n_total": 728919,
+      "n_nonzero": 675713,
+      "win_rate_nonzero": 0.7071878149451024,
+      "statistic": 39045671772.0,
+      "p_value": 0.0
+    },
+    "Full_vs_NoMultiScale": {
+      "delta": 0.07802071938297547,
+      "n_total": 728919,
+      "n_nonzero": 586778,
+      "win_rate_nonzero": 0.5655341543138972,
+      "statistic": 52300678842.5,
+      "p_value": 0.0
+    },
+    "Full_vs_No2Hop": {
+      "delta": 0.05981577752056197,
+      "n_total": 728919,
+      "n_nonzero": 392553,
+      "win_rate_nonzero": 0.8398305451747917,
+      "statistic": 9591569499.5,
+      "p_value": 0.0
+    }
+  },
+  "elapsed_seconds": 276.8
+}

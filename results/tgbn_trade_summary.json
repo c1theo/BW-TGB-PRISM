@@ -1,0 +1,89 @@
+{
+  "dataset": "tgbn-trade",
+  "metric": "NDCG@10 (official py-tgb Evaluator)",
+  "streaming_protocol": "strictly ts_hist < t (annual carry-forward of last strictly-past active exporter vector)",
+  "n_test_queries": 675,
+  "op16_future_corruption_max_abs_diff": 0.0,
+  "baselines": {
+    "MovingAverage": {
+      "val_ndcg10": 0.846733,
+      "test_ndcg10": 0.820238
+    },
+    "PersistentForecast": {
+      "val_ndcg10": 0.86727,
+      "test_ndcg10": 0.846876
+    }
+  },
+  "ablations": {
+    "NoMultiScale": {
+      "arm": "Ablation_NoMultiScale",
+      "n_features": 24,
+      "val_ndcg10": 0.878594,
+      "test_ndcg10": 0.860507,
+      "cfg": {
+        "lgb_logres": 0.293,
+        "lgb_rawres": 0.2603,
+        "cb_logres": 0.2585,
+        "xgb_logres": 0.1872,
+        "p0": 0.001
+      }
+    },
+    "No2HopGravity": {
+      "arm": "Ablation_No2HopGravity",
+      "n_features": 31,
+      "val_ndcg10": 0.877794,
+      "test_ndcg10": 0.856769,
+      "cfg": {
+        "lgb_logres": 0.2058,
+        "lgb_rawres": 0.5695,
+        "cb_logres": 0.1098,
+        "xgb_logres": 0.0568,
+        "p0": 0.0581
+      }
+    },
+    "BW_TGB_PRISM_Full": {
+      "arm": "BW_TGB_PRISM_Full",
+      "n_features": 43,
+      "val_ndcg10": 0.877567,
+      "test_ndcg10": 0.860484,
+      "cfg": {
+        "lgb_logres": 0.293,
+        "lgb_rawres": 0.2603,
+        "cb_logres": 0.2585,
+        "xgb_logres": 0.1872,
+        "p0": 0.001
+      }
+    }
+  },
+  "paired_wilcoxon_test": {
+    "vs_MovingAverage": {
+      "mean_delta": 0.040245,
+      "wins": 503,
+      "ties": 7,
+      "losses": 165,
+      "wilcoxon_p": 1.6335893676670796e-39
+    },
+    "vs_Persistence": {
+      "mean_delta": 0.013607,
+      "wins": 336,
+      "ties": 61,
+      "losses": 278,
+      "wilcoxon_p": 0.0002582903696530349
+    },
+    "vs_NoMultiScale": {
+      "mean_delta": -2.3e-05,
+      "wins": 210,
+      "ties": 205,
+      "losses": 260,
+      "wilcoxon_p": 0.12602045144955992
+    },
+    "vs_No2HopGravity": {
+      "mean_delta": 0.003715,
+      "wins": 227,
+      "ties": 236,
+      "losses": 212,
+      "wilcoxon_p": 0.09379776426934802
+    }
+  },
+  "elapsed_s": 373.6
+}

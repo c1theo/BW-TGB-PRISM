@@ -1,0 +1,429 @@
+{
+  "engine": "BW-TGB-PRISM",
+  "date_utc": "2026-12-25",
+  "benchmark_suite": "Official NeurIPS/McGill/Mila/Stanford Temporal Graph Benchmark (TGB, py-tgb)",
+  "streaming_protocol": "[per-timestamp] strictly ts_hist < t; true observed edges at timestamp t committed strictly AFTER scoring all candidate queries at t; negative samples never enter streaming memory",
+  "evaluation_integrity": {
+    "official_py_tgb_splits": true,
+    "official_py_tgb_negative_samples": true,
+    "unmodified_official_evaluators": [
+      "tgb.nodeproppred.evaluate.Evaluator",
+      "tgb.linkproppred.evaluate.Evaluator"
+    ],
+    "val_only_model_and_gate_selection": true,
+    "zero_test_keep_best": true,
+    "all_4_op16_future_corruption_diffs_exact_zero": true
+  },
+  "total_edges_evaluated_across_4_graphs": 28308745,
+  "total_official_test_queries": 4174626,
+  "official_live_leaderboard_snapshot_date": "2026-12-25",
+  "official_live_leaderboard_source": "https://tgb.complexdatalab.com/docs/leader_linkprop/ & leader_nodeprop/",
+  "datasets": {
+    "tgbn-trade": {
+      "dataset": "tgbn-trade",
+      "metric": "NDCG@10 (official py-tgb Evaluator)",
+      "streaming_protocol": "strictly ts_hist < t (annual carry-forward of last strictly-past active exporter vector)",
+      "n_test_queries": 675,
+      "op16_future_corruption_max_abs_diff": 0.0,
+      "baselines": {
+        "MovingAverage": {
+          "val_ndcg10": 0.846733,
+          "test_ndcg10": 0.820238
+        },
+        "PersistentForecast": {
+          "val_ndcg10": 0.86727,
+          "test_ndcg10": 0.846876
+        }
+      },
+      "ablations": {
+        "NoMultiScale": {
+          "arm": "Ablation_NoMultiScale",
+          "n_features": 24,
+          "val_ndcg10": 0.878594,
+          "test_ndcg10": 0.860507,
+          "cfg": {
+            "lgb_logres": 0.293,
+            "lgb_rawres": 0.2603,
+            "cb_logres": 0.2585,
+            "xgb_logres": 0.1872,
+            "p0": 0.001
+          }
+        },
+        "No2HopGravity": {
+          "arm": "Ablation_No2HopGravity",
+          "n_features": 31,
+          "val_ndcg10": 0.877794,
+          "test_ndcg10": 0.856769,
+          "cfg": {
+            "lgb_logres": 0.2058,
+            "lgb_rawres": 0.5695,
+            "cb_logres": 0.1098,
+            "xgb_logres": 0.0568,
+            "p0": 0.0581
+          }
+        },
+        "BW_TGB_PRISM_Full": {
+          "arm": "BW_TGB_PRISM_Full",
+          "n_features": 43,
+          "val_ndcg10": 0.877567,
+          "test_ndcg10": 0.860484,
+          "cfg": {
+            "lgb_logres": 0.293,
+            "lgb_rawres": 0.2603,
+            "cb_logres": 0.2585,
+            "xgb_logres": 0.1872,
+            "p0": 0.001
+          }
+        }
+      },
+      "paired_wilcoxon_test": {
+        "vs_MovingAverage": {
+          "mean_delta": 0.040245,
+          "wins": 503,
+          "ties": 7,
+          "losses": 165,
+          "wilcoxon_p": 1.6335893676670796e-39
+        },
+        "vs_Persistence": {
+          "mean_delta": 0.013607,
+          "wins": 336,
+          "ties": 61,
+          "losses": 278,
+          "wilcoxon_p": 0.0002582903696530349
+        },
+        "vs_NoMultiScale": {
+          "mean_delta": -2.3e-05,
+          "wins": 210,
+          "ties": 205,
+          "losses": 260,
+          "wilcoxon_p": 0.12602045144955992
+        },
+        "vs_No2HopGravity": {
+          "mean_delta": 0.003715,
+          "wins": 227,
+          "ties": 236,
+          "losses": 212,
+          "wilcoxon_p": 0.09379776426934802
+        }
+      },
+      "elapsed_s": 373.6
+    },
+    "tgbl-wiki": {
+      "dataset": "tgbl-wiki",
+      "task": "dynamic_link_prediction",
+      "eval_metric": "mrr",
+      "streaming_protocol": "[per-timestamp] strictly ts_hist < t; true edges at t committed strictly AFTER scoring all queries at t; negative samples never enter memory",
+      "scorer_architecture": "Native C++20+OpenMP 48-Feature Streaming Hawkes/2-Hop/CF Engine + 36-Feature Non-Negative Monotone Decoupled Two-Regime Convex Listwise-InfoNCE Scorer",
+      "n_nodes": 9227,
+      "n_edges_total": 157474,
+      "n_edges_train": 110232,
+      "n_edges_val": 23621,
+      "n_edges_test": 23621,
+      "n_train_queries_sampled": 60000,
+      "k_train_negatives": 24,
+      "train_repeat_rate": 0.6413,
+      "taus5_train_only": [
+        55.87956,
+        558.7955999999999,
+        5587.956,
+        55879.56,
+        558795.6
+      ],
+      "enable_cooc": true,
+      "op16_future_corruption_proof": {
+        "past_max_abs_diff": 0.0,
+        "post_cut_max_abs_diff": 27.291950225830078,
+        "n_past_cands": 4746
+      },
+      "val_selected_model": "Full_2Reg_a05_G20",
+      "val_all_candidates": {
+        "EdgeBank_Streaming": 0.840583,
+        "NoMS_Joint_G10": 0.84568,
+        "NoMS_Joint_G50": 0.84568,
+        "NoMS_2Reg_a05_G20": 0.843908,
+        "NoMS_2Reg_a10_G20": 0.839112,
+        "NoMS_2Reg_a10_G50": 0.839112,
+        "NoMS_2Reg_a05_G50": 0.843908,
+        "NoMS_2Reg_a15_G50": 0.831116,
+        "No2H_Joint_G10": 0.845891,
+        "No2H_Joint_G50": 0.845891,
+        "No2H_2Reg_a05_G20": 0.845692,
+        "No2H_2Reg_a10_G20": 0.845865,
+        "No2H_2Reg_a10_G50": 0.845865,
+        "No2H_2Reg_a05_G50": 0.845692,
+        "No2H_2Reg_a15_G50": 0.845852,
+        "Full_Joint_G10": 0.845312,
+        "Full_Joint_G50": 0.845312,
+        "Full_2Reg_a05_G20": 0.846307,
+        "Full_2Reg_a10_G20": 0.846015,
+        "Full_2Reg_a10_G50": 0.846015,
+        "Full_2Reg_a05_G50": 0.846307,
+        "Full_2Reg_a15_G50": 0.845667
+      },
+      "official_val_mrr": {
+        "EdgeBank_Streaming": 0.840583,
+        "Ablation_NoMultiScale": 0.84568,
+        "Ablation_No2Hop": 0.845891,
+        "BW_TGB_PRISM_Full": 0.846307
+      },
+      "official_test_mrr": {
+        "EdgeBank_Streaming": 0.820312,
+        "Ablation_NoMultiScale": 0.826901,
+        "Ablation_No2Hop": 0.828189,
+        "BW_TGB_PRISM_Full": 0.828203
+      },
+      "paired_wilcoxon_test_mrr": {
+        "Full_vs_EdgeBank": {
+          "delta": 0.007890675114834812,
+          "n_total": 23621,
+          "n_nonzero": 3770,
+          "win_rate_nonzero": 0.7628647214854112,
+          "statistic": 1668045.0,
+          "p_value": 2.8900957984728814e-175
+        },
+        "Full_vs_NoMultiScale": {
+          "delta": 0.0013018429497826053,
+          "n_total": 23621,
+          "n_nonzero": 4000,
+          "win_rate_nonzero": 0.59275,
+          "statistic": 3401968.0,
+          "p_value": 2.358233506855329e-16
+        },
+        "Full_vs_No2Hop": {
+          "delta": 1.344502550977951e-05,
+          "n_total": 23621,
+          "n_nonzero": 3902,
+          "win_rate_nonzero": 0.5984110712455151,
+          "statistic": 3189409.5,
+          "p_value": 1.6005373401137186e-18
+        }
+      },
+      "elapsed_seconds": 63.14
+    },
+    "tgbl-review": {
+      "dataset": "tgbl-review",
+      "task": "dynamic_link_prediction",
+      "eval_metric": "mrr",
+      "streaming_protocol": "[per-timestamp] strictly ts_hist < t; true edges at t committed strictly AFTER scoring all queries at t; negative samples never enter memory",
+      "scorer_architecture": "Native C++20+OpenMP 48-Feature Streaming Hawkes/2-Hop/CF Engine + 36-Feature Non-Negative Monotone Regime-Gated Convex Listwise-InfoNCE/BPR Scorer",
+      "n_nodes": 352637,
+      "n_edges_total": 4873540,
+      "n_edges_train": 3413837,
+      "n_edges_val": 730784,
+      "n_edges_test": 728919,
+      "n_train_queries_sampled": 53617,
+      "k_train_negatives": 24,
+      "train_repeat_rate": 0.0029,
+      "taus5_train_only": [
+        16067.808,
+        160678.08,
+        1606780.8,
+        16067808.0,
+        160678080.0
+      ],
+      "enable_cooc": true,
+      "op16_future_corruption_proof": {
+        "past_max_abs_diff": 0.0,
+        "post_cut_max_abs_diff": 18.63324546813965,
+        "n_past_cands": 4746
+      },
+      "val_selected_model": "Mono_InfoNCE_G0",
+      "val_all_candidates": {
+        "EdgeBank_Streaming": 0.142252,
+        "NoMS_g0": 0.20349,
+        "NoMS_g1": 0.157732,
+        "NoMS_g2": 0.157708,
+        "No2H_g0": 0.200899,
+        "No2H_g1": 0.153228,
+        "No2H_g2": 0.153228,
+        "Mono_InfoNCE_G0": 0.26833,
+        "Mono_InfoNCE_G3": 0.191061,
+        "Mono_InfoNCE_G15": 0.153435,
+        "Mono_InfoNCE_G100": 0.153417,
+        "Mono_Info1e4_G15": 0.153351,
+        "Mono_BPR_G0": 0.23952,
+        "Mono_BPR_G15": 0.15718,
+        "Mono_Blend_G0": 0.258247,
+        "Mono_Blend_G15": 0.154913,
+        "Mono_Blend_G100": 0.154906
+      },
+      "official_val_mrr": {
+        "EdgeBank_Streaming": 0.142252,
+        "Ablation_NoMultiScale": 0.20349,
+        "Ablation_No2Hop": 0.200899,
+        "BW_TGB_PRISM_Full": 0.26833
+      },
+      "official_test_mrr": {
+        "EdgeBank_Streaming": 0.167233,
+        "Ablation_NoMultiScale": 0.270504,
+        "Ablation_No2Hop": 0.288709,
+        "BW_TGB_PRISM_Full": 0.348525
+      },
+      "paired_wilcoxon_test_mrr": {
+        "Full_vs_EdgeBank": {
+          "delta": 0.18129196793301933,
+          "n_total": 728919,
+          "n_nonzero": 675713,
+          "win_rate_nonzero": 0.7071878149451024,
+          "statistic": 39045671772.0,
+          "p_value": 0.0
+        },
+        "Full_vs_NoMultiScale": {
+          "delta": 0.07802071938297547,
+          "n_total": 728919,
+          "n_nonzero": 586778,
+          "win_rate_nonzero": 0.5655341543138972,
+          "statistic": 52300678842.5,
+          "p_value": 0.0
+        },
+        "Full_vs_No2Hop": {
+          "delta": 0.05981577752056197,
+          "n_total": 728919,
+          "n_nonzero": 392553,
+          "win_rate_nonzero": 0.8398305451747917,
+          "statistic": 9591569499.5,
+          "p_value": 0.0
+        }
+      },
+      "elapsed_seconds": 276.8
+    },
+    "tgbl-coin": {
+      "dataset": "tgbl-coin",
+      "task": "dynamic_link_prediction",
+      "eval_metric": "mrr",
+      "streaming_protocol": "[per-timestamp] strictly ts_hist < t; true edges at t committed strictly AFTER scoring all queries at t; negative samples never enter memory",
+      "scorer_architecture": "Native C++20+OpenMP 48-Feature Streaming Hawkes/2-Hop/CF Engine + 36-Feature Non-Negative Monotone Decoupled Two-Regime Convex Listwise-InfoNCE Scorer",
+      "n_nodes": 638486,
+      "n_edges_total": 22809486,
+      "n_edges_train": 15966659,
+      "n_edges_val": 3421416,
+      "n_edges_test": 3421411,
+      "n_train_queries_sampled": 59995,
+      "k_train_negatives": 24,
+      "train_repeat_rate": 0.5365,
+      "taus5_train_only": [
+        398.54388,
+        3985.4387999999994,
+        39854.388,
+        398543.88,
+        3985438.8
+      ],
+      "enable_cooc": true,
+      "op16_future_corruption_proof": {
+        "past_max_abs_diff": 0.0,
+        "post_cut_max_abs_diff": 28.05409049987793,
+        "n_past_cands": 4758
+      },
+      "val_selected_model": "Full_2Reg_a05_G50",
+      "val_all_candidates": {
+        "EdgeBank_Streaming": 0.778043,
+        "NoMS_Joint_G10": 0.714893,
+        "NoMS_Joint_G50": 0.714891,
+        "NoMS_2Reg_a05_G20": 0.78228,
+        "NoMS_2Reg_a10_G20": 0.775501,
+        "NoMS_2Reg_a10_G50": 0.775501,
+        "NoMS_2Reg_a05_G50": 0.78228,
+        "NoMS_2Reg_a15_G50": 0.767723,
+        "No2H_Joint_G10": 0.739944,
+        "No2H_Joint_G50": 0.739943,
+        "No2H_2Reg_a05_G20": 0.775482,
+        "No2H_2Reg_a10_G20": 0.758206,
+        "No2H_2Reg_a10_G50": 0.758207,
+        "No2H_2Reg_a05_G50": 0.775481,
+        "No2H_2Reg_a15_G50": 0.743174,
+        "Full_Joint_G10": 0.739751,
+        "Full_Joint_G50": 0.739752,
+        "Full_2Reg_a05_G20": 0.775133,
+        "Full_2Reg_a10_G20": 0.757387,
+        "Full_2Reg_a10_G50": 0.757387,
+        "Full_2Reg_a05_G50": 0.775134,
+        "Full_2Reg_a15_G50": 0.740775
+      },
+      "official_val_mrr": {
+        "EdgeBank_Streaming": 0.778043,
+        "Ablation_NoMultiScale": 0.78228,
+        "Ablation_No2Hop": 0.775482,
+        "BW_TGB_PRISM_Full": 0.775134
+      },
+      "official_test_mrr": {
+        "EdgeBank_Streaming": 0.804702,
+        "Ablation_NoMultiScale": 0.804934,
+        "Ablation_No2Hop": 0.797634,
+        "BW_TGB_PRISM_Full": 0.797351
+      },
+      "paired_wilcoxon_test_mrr": {
+        "Full_vs_EdgeBank": {
+          "delta": -0.007351385145271856,
+          "n_total": 3421411,
+          "n_nonzero": 720582,
+          "win_rate_nonzero": 0.4884163079288686,
+          "statistic": 115071691580.0,
+          "p_value": 0.0
+        },
+        "Full_vs_NoMultiScale": {
+          "delta": -0.007582803153469278,
+          "n_total": 3421411,
+          "n_nonzero": 591804,
+          "win_rate_nonzero": 0.4026130272860609,
+          "statistic": 70429326562.5,
+          "p_value": 0.0
+        },
+        "Full_vs_No2Hop": {
+          "delta": -0.0002831067051355754,
+          "n_total": 3421411,
+          "n_nonzero": 135716,
+          "win_rate_nonzero": 0.46402045447846973,
+          "statistic": 4459293355.0,
+          "p_value": 5.9182740697704565e-24
+        }
+      },
+      "elapsed_seconds": 585.53
+    }
+  },
+  "source_artifacts_sha256": {
+    "bw_tgb_prism_stream.cpp": {
+      "bytes": 21003,
+      "sha256": "a025150de4d18ee3cc904c518310f85ce53e574b2f81ca7dbf7b7abdb0f38d1d"
+    },
+    "solve_tgbn_trade_v2.py": {
+      "bytes": 24947,
+      "sha256": "27d0fb938e9ae3abe960bb03b5775702f3f2a38e613a9337c66ba08c9a505f29"
+    },
+    "solve_tgbl_prism_final.py": {
+      "bytes": 32408,
+      "sha256": "6d9a283f513a408212809021a65585875704221d93988d6b157f57f8674324ff"
+    },
+    "polish_wiki_coin.py": {
+      "bytes": 20265,
+      "sha256": "a1121be376251381a7fa373ab3d466a818a890386be8268d6b93a00fa14f0b90"
+    },
+    "make_tgb_dashboard.py": {
+      "bytes": 6205,
+      "sha256": "ee8d71c3ef08c03b316b02d0e86101b059f81c67f97ebb9e1202eba8599aabb0"
+    },
+    "test_tgb_op16.py": {
+      "bytes": 12189,
+      "sha256": "57fe4cd1df566526a0fb1a22fc299ad1d4c44437e9fd7f2fb8c39c29df653d32"
+    },
+    "official_tgb_leaderboards_live.json": {
+      "bytes": 22975,
+      "sha256": "5616810e3088a1c6ef264c236ea3bab8c2ba83b21f3730f64f0e640d83df7091"
+    },
+    "tgbn_trade_summary.json": {
+      "bytes": 2138,
+      "sha256": "6b6225c23dc0c279b978864c720f2f94d57acee045f44a933e2a7d5bd777ecae"
+    },
+    "tgbl_wiki_summary.json": {
+      "bytes": 2857,
+      "sha256": "519309b9abe4ee26f0872a752e743024011af5eaf3b6ac632a8249e80388466b"
+    },
+    "tgbl_review_summary.json": {
+      "bytes": 2580,
+      "sha256": "230ae6cb6e7b9b14c7707e27e1ee319694a45e21863267455082715dfde8f07f"
+    },
+    "tgbl_coin_summary.json": {
+      "bytes": 2872,
+      "sha256": "12d350d17795c91306465050cc5f6ddb0f6ed7e1c7c592a3cd9a7284c1ac432a"
+    }
+  }
+}

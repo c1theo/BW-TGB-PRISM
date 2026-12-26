@@ -1,0 +1,1068 @@
+{
+  "linkprop": {
+    "Leaderboard for tgbl-wiki-v2": [
+      [
+        "Rank",
+        "Method",
+        "Test MRR",
+        "Validation MRR",
+        "Contact",
+        "References",
+        "Date"
+      ],
+      [
+        "1",
+        "PagePulse [per-timestamp]",
+        "0.841 \u00b1 0.001",
+        "0.857 \u00b1 0.001",
+        "Arnav Singh (Independent researcher)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "2",
+        "ClockRace (Hypersleep) [per-timestamp]",
+        "0.835 \u00b1 0.001",
+        "0.852 \u00b1 0.001",
+        "Tero Keski-Valkama (Hypersleep)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "3",
+        "TRACE [per-timestamp]",
+        "0.833 \u00b1 0.001",
+        "0.849 \u00b1 0.001",
+        "Ken Wu (Independent researcher)",
+        "Paper, Code",
+        "Nov. 13th, 2026"
+      ],
+      [
+        "4",
+        "TPNet",
+        "0.827 \u00b1 0.001",
+        "0.842 \u00b1 0.001",
+        "Xiaodong Lu (Beihang University)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "5",
+        "Heuristic(LocalGlobal)",
+        "0.821",
+        "0.842",
+        "King AI Labs team",
+        "Paper, Code",
+        "January 20th, 2026"
+      ],
+      [
+        "6",
+        "HyperEvent",
+        "0.810 \u00b1 0.002",
+        "0.824 \u00b1 0.002",
+        "Jian Gao (Xidian)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "7",
+        "DyGFormer",
+        "0.798 \u00b1 0.004",
+        "0.816 \u00b1 0.005",
+        "Le Yu (Beihang University)",
+        "Paper, Code",
+        "August 22nd, 2023"
+      ],
+      [
+        "8",
+        "NAT",
+        "0.749 \u00b1 0.010",
+        "0.773 \u00b1 0.011",
+        "TGB team",
+        "Paper, Code",
+        "August 22nd, 2023"
+      ],
+      [
+        "9",
+        "Base3",
+        "0.743",
+        "0.727",
+        "Emma Kondrup (Mila)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "10",
+        "DyGMamba",
+        "0.739 \u00b1 0.009",
+        "0.763 \u00b1 0.010",
+        "Zifeng Ding (University of Cambridge)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "11",
+        "TNCN",
+        "0.718 \u00b1 0.001",
+        "0.741 \u00b1 0.001",
+        "Xiaohui Zhang (PKU)",
+        "Paper, Code",
+        "August 25th, 2024"
+      ],
+      [
+        "12",
+        "CAWN",
+        "0.711 \u00b1 0.006",
+        "0.743 \u00b1 0.004",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "13",
+        "CTAN",
+        "0.668 \u00b1 0.007",
+        "-",
+        "Alessio Gravina (University of Pisa)",
+        "Paper, Code",
+        "May 26th, 2025"
+      ],
+      [
+        "14",
+        "EdgeBank(tw)",
+        "0.571",
+        "0.600",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "15",
+        "EdgeBank(unlimited)",
+        "0.495",
+        "0.527",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "16",
+        "HTGN(UTG)",
+        "0.464 \u00b1 0.005",
+        "0.523 \u00b1 0.005",
+        "Shenyang Huang (McGill University)",
+        "Paper, Code",
+        "Feb 27th, 2025"
+      ],
+      [
+        "17",
+        "EGCNo(UTG)",
+        "0.398 \u00b1 0.007",
+        "0.453 \u00b1 0.006",
+        "Shenyang Huang (McGill University)",
+        "Paper, Code",
+        "Feb 27th, 2025"
+      ],
+      [
+        "18",
+        "TGN",
+        "0.396 \u00b1 0.060",
+        "0.435 \u00b1 0.069",
+        "TGB team",
+        "Paper, Code",
+        "August 7th, 2023"
+      ],
+      [
+        "19",
+        "GCLSTM(UTG)",
+        "0.374 \u00b1 0.010",
+        "0.421 \u00b1 0.003",
+        "Shenyang Huang (McGill University)",
+        "Paper, Code",
+        "Feb 27th, 2025"
+      ],
+      [
+        "20",
+        "GCN(UTG)",
+        "0.336 \u00b1 0.009",
+        "0.404 \u00b1 0.008",
+        "Shenyang Huang (McGill University)",
+        "Paper, Code",
+        "Feb 27th, 2025"
+      ],
+      [
+        "21",
+        "TCL",
+        "0.207 \u00b1 0.025",
+        "0.198 \u00b1 0.016",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "22",
+        "TGAT",
+        "0.141 \u00b1 0.007",
+        "0.131 \u00b1 0.008",
+        "TGB team",
+        "Paper, Code",
+        "August 22th, 2023"
+      ],
+      [
+        "23",
+        "GraphMixer",
+        "0.118 \u00b1 0.002",
+        "0.113 \u00b1 0.003",
+        "TGB team",
+        "Paper, Code",
+        "August 7th, 2023"
+      ],
+      [
+        "24",
+        "DyRep",
+        "0.050 \u00b1 0.017",
+        "0.072 \u00b1 0.009",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ]
+    ],
+    "Leaderboard for tgbl-review-v2": [
+      [
+        "Rank",
+        "Method",
+        "Test MRR",
+        "Validation MRR",
+        "Contact",
+        "References",
+        "Date"
+      ],
+      [
+        "1",
+        "ClockRace (Hypersleep) [per-timestamp]",
+        "0.540 \u00b1 0.001",
+        "0.488 \u00b1 0.001",
+        "Tero Keski-Valkama (Hypersleep)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "2",
+        "GraphMixer",
+        "0.521 \u00b1 0.015",
+        "0.428 \u00b1 0.019",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "3",
+        "CTAN",
+        "0.405 \u00b1 0.004",
+        "-",
+        "Alessio Gravina (University of Pisa)",
+        "Paper, Code",
+        "May 26th, 2025"
+      ],
+      [
+        "4",
+        "TNCN",
+        "0.377 \u00b1 0.010",
+        "0.325 \u00b1 0.003",
+        "Xiaohui Zhang (PKU)",
+        "Paper, Code",
+        "August 25th, 2024"
+      ],
+      [
+        "5",
+        "TGAT",
+        "0.355 \u00b1 0.012",
+        "0.324 \u00b1 0.006",
+        "TGB team",
+        "Paper, Code",
+        "August 22th, 2023"
+      ],
+      [
+        "6",
+        "TGN",
+        "0.349 \u00b1 0.020",
+        "0.313 \u00b1 0.012",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "7",
+        "NAT",
+        "0.341 \u00b1 0.020",
+        "0.302 \u00b1 0.011",
+        "TGB team",
+        "Paper, Code",
+        "August 22nd, 2023"
+      ],
+      [
+        "8",
+        "DyGFormer",
+        "0.224 \u00b1 0.015",
+        "0.219 \u00b1 0.017",
+        "Le Yu (Beihang University)",
+        "Paper, Code",
+        "September 21st, 2023"
+      ],
+      [
+        "9",
+        "DyRep",
+        "0.220 \u00b1 0.030",
+        "0.216 \u00b1 0.031",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "10",
+        "EGCNo(UTG)",
+        "0.195 \u00b1 0.001",
+        "0.156 \u00b1 0.001",
+        "Shenyang Huang (McGill University)",
+        "Paper, Code",
+        "Feb 27th, 2025"
+      ],
+      [
+        "11",
+        "CAWN",
+        "0.193 \u00b1 0.001",
+        "0.200 \u00b1 0.001",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "12",
+        "TCL",
+        "0.193 \u00b1 0.009",
+        "0.199 \u00b1 0.007",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "13",
+        "GCN(UTG)",
+        "0.186 \u00b1 0.002",
+        "0.200 \u00b1 0.002",
+        "Shenyang Huang (McGill University)",
+        "Paper, Code",
+        "Feb 27th, 2025"
+      ],
+      [
+        "14",
+        "Base3",
+        "0.108",
+        "0.101",
+        "Emma Kondrup (Mila)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "15",
+        "HTGN(UTG)",
+        "0.104 \u00b1 0.002",
+        "0.097 \u00b1 0.002",
+        "Shenyang Huang (McGill University)",
+        "Paper, Code",
+        "Feb 27th, 2025"
+      ],
+      [
+        "16",
+        "GCLSTM(UTG)",
+        "0.095 \u00b1 0.002",
+        "0.098 \u00b1 0.002",
+        "Shenyang Huang (McGill University)",
+        "Paper, Code",
+        "Feb 27th, 2025"
+      ],
+      [
+        "17",
+        "EdgeBank(tw)",
+        "0.025",
+        "0.024",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ],
+      [
+        "18",
+        "EdgeBank(unlimited)",
+        "0.023",
+        "0.023",
+        "TGB team",
+        "Paper, Code",
+        "July 27th, 2023"
+      ]
+    ],
+    "Leaderboard for tgbl-coin-v2": [
+      [
+        "Rank",
+        "Method",
+        "Test MRR",
+        "Validation MRR",
+        "Contact",
+        "References",
+        "Date"
+      ],
+      [
+        "1",
+        "ClockRace (Hypersleep) [per-timestamp]",
+        "0.869 \u00b1 0.001",
+        "0.854 \u00b1 0.001",
+        "Tero Keski-Valkama (Hypersleep)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "2",
+        "TPNet",
+        "0.832 \u00b1 0.001",
+        "0.796 \u00b1 0.0035",
+        "Xiaodong Lu (Beihang University)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "3",
+        "Heuristic(LocalRecencyLocalPopularity)",
+        "0.774",
+        "0.743",
+        "King AI Labs team",
+        "Paper, Code",
+        "January 20th, 2026"
+      ],
+      [
+        "4",
+        "HyperEvent",
+        "0.773 \u00b1 0.002",
+        "0.750 \u00b1 0.002",
+        "Jian Gao (Xidian)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "5",
+        "TNCN",
+        "0.762 \u00b1 0.004",
+        "0.740 \u00b1 0.002",
+        "Xiaohui Zhang (PKU)",
+        "Paper, Code",
+        "August 25th, 2024"
+      ],
+      [
+        "6",
+        "DyGFormer",
+        "0.752 \u00b1 0.004",
+        "0.730 \u00b1 0.002",
+        "Le Yu (Beihang University)",
+        "Paper, Code",
+        "November 2nd, 2023"
+      ],
+      [
+        "7",
+        "CTAN",
+        "0.748 \u00b1 0.004",
+        "-",
+        "Alessio Gravina (University of Pisa)",
+        "Paper, Code",
+        "May 26th, 2025"
+      ],
+      [
+        "8",
+        "TGN",
+        "0.586 \u00b1 0.037",
+        "0.607 \u00b1 0.014",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ],
+      [
+        "9",
+        "EdgeBank(tw)",
+        "0.580",
+        "0.492",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ],
+      [
+        "10",
+        "DyRep",
+        "0.452 \u00b1 0.046",
+        "0.512 \u00b1 0.014",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ],
+      [
+        "11",
+        "EdgeBank(unlimited)",
+        "0.359",
+        "0.315",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ]
+    ],
+    "Leaderboard for tgbl-comment": [
+      [
+        "Rank",
+        "Method",
+        "Test MRR",
+        "Validation MRR",
+        "Contact",
+        "References",
+        "Date"
+      ],
+      [
+        "1",
+        "TPNet",
+        "0.825 \u00b1 0.006",
+        "0.769 \u00b1 0.011",
+        "Xiaodong Lu (Beihang University)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "2",
+        "HyperEvent",
+        "0.760 \u00b1 0.002",
+        "0.715 \u00b1 0.003",
+        "Jian Gao (Xidian)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "3",
+        "Heuristic(GlobalRecency)",
+        "0.723",
+        "0.684",
+        "King AI Labs team",
+        "Paper, Code",
+        "January 20th, 2026"
+      ],
+      [
+        "4",
+        "TNCN",
+        "0.697 \u00b1 0.006",
+        "0.643 \u00b1 0.003",
+        "Xiaohui Zhang (PKU)",
+        "Paper, Code",
+        "August 25th, 2024"
+      ],
+      [
+        "5",
+        "CTAN",
+        "0.671 \u00b1 0.067",
+        "-",
+        "Alessio Gravina (University of Pisa)",
+        "Paper, Code",
+        "May 26th, 2025"
+      ],
+      [
+        "6",
+        "DyGFormer",
+        "0.670 \u00b1 0.001",
+        "0.613 \u00b1 0.003",
+        "Le Yu (Beihang University)",
+        "Paper, Code",
+        "September 21st, 2023"
+      ],
+      [
+        "7",
+        "Base3",
+        "0.4492",
+        "0.4257",
+        "Emma Kondrup (Mila)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "8",
+        "TGN",
+        "0.379 \u00b1 0.021",
+        "0.356 \u00b1 0.019",
+        "TGB team",
+        "Paper, Code",
+        "June 7th, 2023"
+      ],
+      [
+        "9",
+        "DyRep",
+        "0.289 \u00b1 0.033",
+        "0.291 \u00b1 0.028",
+        "TGB team",
+        "Paper, Code",
+        "June 7th, 2023"
+      ],
+      [
+        "10",
+        "EdgeBank(tw)",
+        "0.149",
+        "0.124",
+        "TGB team",
+        "Paper, Code",
+        "June 7th, 2023"
+      ],
+      [
+        "11",
+        "EdgeBank(unlimited)",
+        "0.129",
+        "0.109",
+        "TGB team",
+        "Paper, Code",
+        "June 7th, 2023"
+      ]
+    ],
+    "Leaderboard for tgbl-flight-v2": [
+      [
+        "Rank",
+        "Method",
+        "Test MRR",
+        "Validation MRR",
+        "Contact",
+        "References",
+        "Date"
+      ],
+      [
+        "1",
+        "Route Memory",
+        "0.916 \u00b1 0.001",
+        "0.919 \u00b1 0.001",
+        "Arnav Singh (Independent researcher)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "2",
+        "ClockRace (Hypersleep) [per-timestamp]",
+        "0.909 \u00b1 0.001",
+        "0.915 \u00b1 0.001",
+        "Tero Keski-Valkama (Hypersleep)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "3",
+        "TPNet",
+        "0.884 \u00b1 0.001",
+        "0.892 \u00b1 0.001",
+        "Xiaodong Lu (Beihang University)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "4",
+        "Heuristic(LocalRecencyLocalPopularity)",
+        "0.878",
+        "0.884",
+        "King AI Labs team",
+        "Paper, Code",
+        "January 20th, 2026"
+      ],
+      [
+        "5",
+        "HyperEvent",
+        "0.877 \u00b1 0.003",
+        "0.885 \u00b1 0.003",
+        "Jian Gao (Xidian)",
+        "Paper, Code",
+        "August 14th, 2025"
+      ],
+      [
+        "6",
+        "TNCN",
+        "0.820 \u00b1 0.004",
+        "0.831 \u00b1 0.003",
+        "Xiaohui Zhang (PKU)",
+        "Paper, Code",
+        "August 25th, 2024"
+      ],
+      [
+        "7",
+        "TGN",
+        "0.705 \u00b1 0.020",
+        "0.731 \u00b1 0.010",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ],
+      [
+        "8",
+        "DyRep",
+        "0.556 \u00b1 0.014",
+        "0.573 \u00b1 0.013",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ],
+      [
+        "9",
+        "EdgeBank(tw)",
+        "0.387",
+        "0.363",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ],
+      [
+        "10",
+        "EdgeBank(unlimited)",
+        "0.167",
+        "0.166",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ]
+    ]
+  },
+  "nodeprop": {
+    "Leaderboard for tgbn-trade": [
+      [
+        "Rank",
+        "Method",
+        "Test NDCG@10",
+        "Validation NDCG@10",
+        "Contact",
+        "References",
+        "Date"
+      ],
+      [
+        "1",
+        "Trade Residual Ranker",
+        "0.870 \u00b1 0.001",
+        "0.877 \u00b1 0.001",
+        "Arnav Singh (Independent researcher)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "2",
+        "ClockRace (Hypersleep)",
+        "0.869 \u00b1 0.001",
+        "0.875 \u00b1 0.001",
+        "Tero Keski-Valkama (Hypersleep)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "3",
+        "NAVIS",
+        "0.863",
+        "0.860",
+        "Or Feldman (BGU)",
+        "Paper, Code",
+        "October 20th, 2025"
+      ],
+      [
+        "4",
+        "Persistent Forecast",
+        "0.855",
+        "0.860",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ],
+      [
+        "5",
+        "Moving Average",
+        "0.823",
+        "0.841",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ],
+      [
+        "6",
+        "TGNv2",
+        "0.735",
+        "0.807",
+        "Benedict Aaron Tjandra(University of Oxford)",
+        "Paper, Code",
+        "November 15th, 2024"
+      ],
+      [
+        "7",
+        "DyGFormer",
+        "0.388 \u00b1 0.006",
+        "0.408 \u00b1 0.006",
+        "Le Yu (Beihang University)",
+        "Paper, Code",
+        "August 22nd, 2023"
+      ],
+      [
+        "8",
+        "TGN",
+        "0.374 \u00b1 0.001",
+        "0.395 \u00b1 0.002",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ],
+      [
+        "9",
+        "DyRep",
+        "0.374 \u00b1 0.001",
+        "0.394 \u00b1 0.001",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ]
+    ],
+    "Leaderboard for tgbn-genre": [
+      [
+        "1",
+        "ClockRace (Hypersleep)",
+        "0.547 \u00b1 0.001",
+        "0.539 \u00b1 0.001",
+        "Tero Keski-Valkama (Hypersleep)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "2",
+        "Genre Memory Ranker",
+        "0.538 \u00b1 0.001",
+        "0.530 \u00b1 0.001",
+        "Arnav Singh (Independent researcher)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "3",
+        "NAVIS",
+        "0.528",
+        "0.517",
+        "Or Feldman (BGU)",
+        "Paper, Code",
+        "October 20th, 2025"
+      ],
+      [
+        "4",
+        "Moving Average",
+        "0.509",
+        "0.499",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ],
+      [
+        "5",
+        "TGNv2",
+        "0.469",
+        "0.481",
+        "Benedict Aaron Tjandra(University of Oxford)",
+        "Paper, Code",
+        "November 15th, 2024"
+      ],
+      [
+        "6",
+        "TGN",
+        "0.367 \u00b1 0.058",
+        "0.403 \u00b1 0.010",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ],
+      [
+        "7",
+        "DyGFormer",
+        "0.365 \u00b1 0.002",
+        "0.371 \u00b1 0.001",
+        "Le Yu (Beihang University)",
+        "Paper, Code",
+        "August 22nd, 2023"
+      ],
+      [
+        "8",
+        "Persistent Forecast",
+        "0.357",
+        "0.350",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ],
+      [
+        "9",
+        "DyRep",
+        "0.351 \u00b1 0.001",
+        "0.357 \u00b1 0.001",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ]
+    ],
+    "Leaderboard for tgbn-reddit": [
+      [
+        "Rank",
+        "Method",
+        "Test NDCG@10",
+        "Validation NDCG@10",
+        "Contact",
+        "References",
+        "Date"
+      ],
+      [
+        "1",
+        "Habit Memory Ranker",
+        "0.591 \u00b1 0.001",
+        "0.605 \u00b1 0.001",
+        "Arnav Singh (Independent researcher)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "2",
+        "ClockRace (Hypersleep)",
+        "0.587 \u00b1 0.001",
+        "0.601 \u00b1 0.001",
+        "Tero Keski-Valkama (Hypersleep)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "3",
+        "NAVIS",
+        "0.569",
+        "0.584",
+        "Or Feldman (BGU)",
+        "Paper, Code",
+        "October 20th, 2025"
+      ],
+      [
+        "4",
+        "Moving Average",
+        "0.559",
+        "0.574",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ],
+      [
+        "5",
+        "TGNv2",
+        "0.507",
+        "0.544",
+        "Benedict Aaron Tjandra(University of Oxford)",
+        "Paper, Code",
+        "November 15th, 2024"
+      ],
+      [
+        "6",
+        "Persistent Forecast",
+        "0.369",
+        "0.380",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ],
+      [
+        "7",
+        "DyGFormer",
+        "0.316 \u00b1 0.001",
+        "0.348 \u00b1 0.001",
+        "Le Yu (Beihang University)",
+        "Paper, Code",
+        "August 22nd, 2023"
+      ],
+      [
+        "8",
+        "TGN",
+        "0.315 \u00b1 0.020",
+        "0.379 \u00b1 0.004",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ],
+      [
+        "9",
+        "DyRep",
+        "0.312 \u00b1 0.001",
+        "0.344 \u00b1 0.001",
+        "TGB team",
+        "Paper, Code",
+        "August 6th, 2023"
+      ]
+    ],
+    "Leaderboard for tgbn-token": [
+      [
+        "Rank",
+        "Method",
+        "Test NDCG@10",
+        "Validation NDCG@10",
+        "Contact",
+        "References",
+        "Date"
+      ],
+      [
+        "1",
+        "ClockRace (Hypersleep)",
+        "0.516 \u00b1 0.001",
+        "0.502 \u00b1 0.001",
+        "Tero Keski-Valkama (Hypersleep)",
+        "Paper, Code",
+        "December 16th, 2026"
+      ],
+      [
+        "2",
+        "NAVIS",
+        "0.513",
+        "0.493",
+        "Or Feldman (BGU)",
+        "Paper, Code",
+        "October 20th, 2025"
+      ],
+      [
+        "3",
+        "Moving Average",
+        "0.508",
+        "0.491",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ],
+      [
+        "4",
+        "Persistent Forecast",
+        "0.430",
+        "0.403",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ],
+      [
+        "5",
+        "TGNv2",
+        "0.294",
+        "0.321",
+        "Benedict Aaron Tjandra(University of Oxford)",
+        "Paper, Code",
+        "November 15th, 2024"
+      ],
+      [
+        "6",
+        "TGN",
+        "0.169 \u00b1 0.006",
+        "0.189 \u00b1 0.005",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ],
+      [
+        "7",
+        "DyRep",
+        "0.141 \u00b1 0.006",
+        "0.151 \u00b1 0.006",
+        "TGB team",
+        "Paper, Code",
+        "September 27th, 2023"
+      ]
+    ]
+  }
+}

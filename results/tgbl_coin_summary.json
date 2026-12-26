@@ -1,0 +1,92 @@
+{
+  "dataset": "tgbl-coin",
+  "task": "dynamic_link_prediction",
+  "eval_metric": "mrr",
+  "streaming_protocol": "[per-timestamp] strictly ts_hist < t; true edges at t committed strictly AFTER scoring all queries at t; negative samples never enter memory",
+  "scorer_architecture": "Native C++20+OpenMP 48-Feature Streaming Hawkes/2-Hop/CF Engine + 36-Feature Non-Negative Monotone Decoupled Two-Regime Convex Listwise-InfoNCE Scorer",
+  "n_nodes": 638486,
+  "n_edges_total": 22809486,
+  "n_edges_train": 15966659,
+  "n_edges_val": 3421416,
+  "n_edges_test": 3421411,
+  "n_train_queries_sampled": 59995,
+  "k_train_negatives": 24,
+  "train_repeat_rate": 0.5365,
+  "taus5_train_only": [
+    398.54388,
+    3985.4387999999994,
+    39854.388,
+    398543.88,
+    3985438.8
+  ],
+  "enable_cooc": true,
+  "op16_future_corruption_proof": {
+    "past_max_abs_diff": 0.0,
+    "post_cut_max_abs_diff": 28.05409049987793,
+    "n_past_cands": 4758
+  },
+  "val_selected_model": "Full_2Reg_a05_G50",
+  "val_all_candidates": {
+    "EdgeBank_Streaming": 0.778043,
+    "NoMS_Joint_G10": 0.714893,
+    "NoMS_Joint_G50": 0.714891,
+    "NoMS_2Reg_a05_G20": 0.78228,
+    "NoMS_2Reg_a10_G20": 0.775501,
+    "NoMS_2Reg_a10_G50": 0.775501,
+    "NoMS_2Reg_a05_G50": 0.78228,
+    "NoMS_2Reg_a15_G50": 0.767723,
+    "No2H_Joint_G10": 0.739944,
+    "No2H_Joint_G50": 0.739943,
+    "No2H_2Reg_a05_G20": 0.775482,
+    "No2H_2Reg_a10_G20": 0.758206,
+    "No2H_2Reg_a10_G50": 0.758207,
+    "No2H_2Reg_a05_G50": 0.775481,
+    "No2H_2Reg_a15_G50": 0.743174,
+    "Full_Joint_G10": 0.739751,
+    "Full_Joint_G50": 0.739752,
+    "Full_2Reg_a05_G20": 0.775133,
+    "Full_2Reg_a10_G20": 0.757387,
+    "Full_2Reg_a10_G50": 0.757387,
+    "Full_2Reg_a05_G50": 0.775134,
+    "Full_2Reg_a15_G50": 0.740775
+  },
+  "official_val_mrr": {
+    "EdgeBank_Streaming": 0.778043,
+    "Ablation_NoMultiScale": 0.78228,
+    "Ablation_No2Hop": 0.775482,
+    "BW_TGB_PRISM_Full": 0.775134
+  },
+  "official_test_mrr": {
+    "EdgeBank_Streaming": 0.804702,
+    "Ablation_NoMultiScale": 0.804934,
+    "Ablation_No2Hop": 0.797634,
+    "BW_TGB_PRISM_Full": 0.797351
+  },
+  "paired_wilcoxon_test_mrr": {
+    "Full_vs_EdgeBank": {
+      "delta": -0.007351385145271856,
+      "n_total": 3421411,
+      "n_nonzero": 720582,
+      "win_rate_nonzero": 0.4884163079288686,
+      "statistic": 115071691580.0,
+      "p_value": 0.0
+    },
+    "Full_vs_NoMultiScale": {
+      "delta": -0.007582803153469278,
+      "n_total": 3421411,
+      "n_nonzero": 591804,
+      "win_rate_nonzero": 0.4026130272860609,
+      "statistic": 70429326562.5,
+      "p_value": 0.0
+    },
+    "Full_vs_No2Hop": {
+      "delta": -0.0002831067051355754,
+      "n_total": 3421411,
+      "n_nonzero": 135716,
+      "win_rate_nonzero": 0.46402045447846973,
+      "statistic": 4459293355.0,
+      "p_value": 5.9182740697704565e-24
+    }
+  },
+  "elapsed_seconds": 585.53
+}
